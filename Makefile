@@ -6,3 +6,6 @@ watch:
 
 run:
 	@go run golings/golings.go run
+
+hint-%:
+	@go run golings/golings.go hint $*
